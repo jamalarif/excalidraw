@@ -111,7 +111,7 @@ export function pointRotateRads<Point extends GlobalPoint | LocalPoint>(
   angle: Radians,
 ): Point {
   return pointFrom(
-    (x - cx) * Math.cos(angle) - (y - cy) * Math.sin(angle) + cx,
+    (x - cx) * Math.cos(angle) + (y - cy) * Math.sin(angle) + cx,
     (x - cx) * Math.sin(angle) + (y - cy) * Math.cos(angle) + cy,
   );
 }
